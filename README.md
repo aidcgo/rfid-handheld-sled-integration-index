@@ -1,0 +1,37 @@
+# RFID handheld and sled SDK request index
+
+AIDC GO (https://www.aidcgo.com/) — Shenzhen MobileX Technology Co., Ltd. (Founded 2011)
+
+This is a public index and integration checklist. It contains **no vendor SDK
+binaries or unpublished SDK API names**. Request model-matched packages through
+[AIDC GO Integration & Support](https://www.aidcgo.com/integration-support/).
+
+| Device | Publicly listed resource | Delivery |
+|---|---|---|
+| [RX-52](https://www.aidcgo.com/product/aidcgo-rx-52/) | Java SDK resources | Request for the chosen configuration |
+| [SX-32](https://www.aidcgo.com/product/aidcgo-sx-32/) | Android and iOS SDK support; Bluetooth 5.0 BLE | Request for the exact host and OS |
+| [RX-56](https://www.aidcgo.com/product/aidcgo-rx-56/) | Java SDK support | Request for the UHF/OS configuration |
+
+The catalogue describes availability, not open-source licensing. Confirm package
+version, release notes, supported OS/ABI, sample application and redistribution terms.
+Do not reuse one model's API or binary for another without written compatibility evidence.
+
+1. Use the [request template](docs/sdk-request.md).
+2. Map the [generic integration architecture](docs/architecture.md) to the supplied API.
+3. Complete [sample acceptance](docs/acceptance-record.md).
+4. Run `npm test` and `npm run demo` for a synthetic inventory-session example.
+
+The example demonstrates within-session deduplication only. Repeated detection is
+not a new asset, and a software count is not evidence of tag-read performance.
+See [public sources](SOURCES.md) and the [SDK index data](config/sdk-index.json).
+
+## Public engineering references
+
+- [Scenario and acceptance scope](https://www.aidcgo.com/solutions/smart-parking-rfid-android-panel-pc/?utm_source=github&utm_medium=referral)
+- [Model specification](https://www.aidcgo.com/product/aidcgo-rx-52/?utm_source=github&utm_medium=referral)
+- [Integration support and SDK requests](https://www.aidcgo.com/integration-support/?utm_source=github&utm_medium=referral)
+- [Project records and engineering reference architectures](https://www.aidcgo.com/case-studies/?utm_source=github&utm_medium=referral)
+
+The project archive separates historical project records from engineering references. These examples are prospective acceptance procedures, not evidence that this repository was tested in a customer installation.
+
+Prepared with AI assistance from the linked public specifications and primary documentation. Hardware results must be entered by the responsible engineer; no field measurements are fabricated.

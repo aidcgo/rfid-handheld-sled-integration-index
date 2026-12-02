@@ -1,0 +1,31 @@
+{
+  "review_date": "2026-12-03",
+  "contact": "sales@aidcgo.com",
+  "support_url": "https://www.aidcgo.com/integration-support/",
+  "resources": [
+    {
+      "model": "RX-52",
+      "listed_sdk": "Java",
+      "product_url": "https://www.aidcgo.com/product/aidcgo-rx-52/",
+      "access": "on request",
+      "package_version": null,
+      "redistribution_permission": null
+    },
+    {
+      "model": "SX-32",
+      "listed_sdk": "Android/iOS",
+      "product_url": "https://www.aidcgo.com/product/aidcgo-sx-32/",
+      "access": "on request",
+      "package_version": null,
+      "redistribution_permission": null
+    },
+    {
+      "model": "RX-56",
+      "listed_sdk": "Java",
+      "product_url": "https://www.aidcgo.com/product/aidcgo-rx-56/",
+      "access": "on request",
+      "package_version": null,
+      "redistribution_permission": null
+    }
+  ]
+}
