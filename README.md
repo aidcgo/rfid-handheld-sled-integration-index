@@ -35,3 +35,13 @@ See [public sources](SOURCES.md) and the [SDK index data](config/sdk-index.json)
 The project archive separates historical project records from engineering references. These examples are prospective acceptance procedures, not evidence that this repository was tested in a customer installation.
 
 Prepared with AI assistance from the linked public specifications and primary documentation. Hardware results must be entered by the responsible engineer; no field measurements are fabricated.
+
+## Choose the host for a field reader
+
+A reader trial also qualifies the host that keeps the inventory session. Use the actual cable or wireless pairing, work gloves, power supply and application account. Capture a single test tag before and after the operator changes work position.
+
+| Where the operator works | Host and acceptance reference |
+| --- | --- |
+| Walking a stock aisle, then docking to close the job | Use the [industrial rugged tablet selection center](https://www.aidcgo.com/products/rugged-tablets/) to match scanner, dock and battery configuration. Bring the [six-page tablet guide](https://www.aidcgo.com/wp-content/themes/aidcgo-blocks/assets/AIDC-GO-Rugged-Tablet-Selection-Guide-2026.pdf) to the trial. |
+| Collecting a read, then typing a service report or connecting an instrument | Use the [rugged notebook and detachable selection center](https://www.aidcgo.com/products/rugged-notebooks/) to match OS, keyboard and wired interfaces. The [five-page notebook guide](https://www.aidcgo.com/wp-content/themes/aidcgo-blocks/assets/AIDC-GO-Rugged-Notebook-Selection-Guide-2026.pdf) includes a sample sign-off sheet. |
+| Walking an outdoor round with a map or inspection app | Compare the [outdoor Android tablet options](https://www.aidcgo.com/products/outdoor-rugged-tablets/) and verify the reader connection on the selected sample. |
