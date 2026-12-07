@@ -25,6 +25,8 @@ The example demonstrates within-session deduplication only. Repeated detection i
 not a new asset, and a software count is not evidence of tag-read performance.
 See [public sources](SOURCES.md) and the [SDK index data](config/sdk-index.json).
 
+For an apparel trial, follow the [replacement hangtag encoding procedure](https://www.aidcgo.com/solutions/apparel-uhf-rfid-hangtag-handheld-encoding/) with one garment and its authorized EPC. Move unused tags out of the read zone, then use the inventory reader to verify the EPC on the finished tag.
+
 ## Public engineering references
 
 - [Scenario and acceptance scope](https://www.aidcgo.com/solutions/smart-parking-rfid-android-panel-pc/?utm_source=github&utm_medium=referral)
@@ -49,3 +51,5 @@ A reader trial also qualifies the host that keeps the inventory session. Use the
 ## Field acquisition beyond reader inventory
 
 Use the [workshop VCI procedure](https://www.aidcgo.com/solutions/automotive-workshop-diagnostic-laptop-vci/) for driver reconnection and report storage, or the [survey-cart radar procedure](https://www.aidcgo.com/solutions/ground-penetrating-radar-acquisition-tablet/) for acquisition-file closure after a link interruption. The [ship engine inspection workflow](https://www.aidcgo.com/solutions/ship-engine-condition-monitoring-tablet/) covers offline round records. The [rail survey trolley workflow](https://www.aidcgo.com/solutions/rail-track-survey-trolley-data-acquisition/) checks time alignment and export reconciliation.
+
+For a separate wired service host, the [field laptop diagnostic guide](https://www.aidcgo.com/resources/rugged-laptop-dual-gigabit-ethernet-rs232-field-diagnostics/) shows how to distinguish the instrument link, the work-order network and the RS232 input. Check the reader SDK and its supported host separately.
