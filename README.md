@@ -53,3 +53,12 @@ A reader trial also qualifies the host that keeps the inventory session. Use the
 Use the [workshop VCI procedure](https://www.aidcgo.com/solutions/automotive-workshop-diagnostic-laptop-vci/) for driver reconnection and report storage, or the [survey-cart radar procedure](https://www.aidcgo.com/solutions/ground-penetrating-radar-acquisition-tablet/) for acquisition-file closure after a link interruption. The [ship engine inspection workflow](https://www.aidcgo.com/solutions/ship-engine-condition-monitoring-tablet/) covers offline round records. The [rail survey trolley workflow](https://www.aidcgo.com/solutions/rail-track-survey-trolley-data-acquisition/) checks time alignment and export reconciliation.
 
 For a separate wired service host, the [field laptop diagnostic guide](https://www.aidcgo.com/resources/rugged-laptop-dual-gigabit-ethernet-rs232-field-diagnostics/) shows how to distinguish the instrument link, the work-order network and the RS232 input. Check the reader SDK and its supported host separately.
+
+## Español (Latinoamérica)
+
+- [Cómo probar un lector RFID UHF portátil para inventarios entre pasillos contiguos](https://www.aidcgo.com/es/resources/lector-uhf-portatil-prueba-inventario-pasillos-contiguos/)
+
+## Português (Brasil)
+
+- [Como repor uma etiqueta de roupa sem criar duas peças no estoque](https://www.aidcgo.com/pt-br/resources/gravacao-epc-etiqueta-vestuario-releitura-independente/)
+- [Como trocar de operador sem misturar leituras de um sled RFID](https://www.aidcgo.com/pt-br/resources/sled-rfid-celular-compartilhado-troca-turno-inventario/)
