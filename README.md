@@ -62,3 +62,11 @@ For a separate wired service host, the [field laptop diagnostic guide](https://w
 
 - [Como repor uma etiqueta de roupa sem criar duas peças no estoque](https://www.aidcgo.com/pt-br/resources/gravacao-epc-etiqueta-vestuario-releitura-independente/)
 - [Como trocar de operador sem misturar leituras de um sled RFID](https://www.aidcgo.com/pt-br/resources/sled-rfid-celular-compartilhado-troca-turno-inventario/)
+
+## Deutsch (DACH) · Inventur und Tagwechsel
+
+Keep raw read events and unique EPCs in separate columns. Record the host, SDK and active session for each trial.
+
+- [Fehlende EPCs im Zielgang und Fremdlesungen im Nachbargang getrennt zählen](https://www.aidcgo.com/de/resources/uhf-rfid-inventur-nachbargang-fehllesungen/)
+- [EPC am Ersatzetikett gegenlesen und den alten Eintrag sperren](https://www.aidcgo.com/de/resources/rfid-etiketten-epc-schreiben-gegenlesen/)
+- [Bluetooth-Zugriff am gemeinsam genutzten Smartphone wiederherstellen und die offene Inventur prüfen](https://www.aidcgo.com/de/resources/rfid-aufsteckleser-schichtwechsel-bluetooth-berechtigung/)
